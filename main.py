@@ -19,7 +19,6 @@ def get_file(file: str):
         file.write(str(result.text))
         file.close()
         i += 1
-#        print(result.text)
     i = 1
     results = soup.find_all('pre', class_='3D"answer"')
     for result in results:
